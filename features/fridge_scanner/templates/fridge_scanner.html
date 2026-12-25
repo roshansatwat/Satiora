@@ -1,0 +1,19 @@
+{% extends "layout.html" %}
+
+{% block title %}Satiora - Fridge Scanner{% endblock %}
+
+{% block content %}
+<div class="bg-[var(--light-bg)]">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 py-10">
+        <h1 class="text-4xl font-extrabold mb-3">Cook what you have</h1>
+        <p class="text-[var(--secondary-text)] mb-8">
+            Take a photo of your fridge or cupboard and get a meal plan built around what is already there.
+        </p>
+
+        <!-- TODO: file input with preview, "Try a sample fridge" button, editable item list, results -->
+        <input id="fridge-image" type="file" accept="image/jpeg,image/png,image/webp">
+        <ul id="item-list"></ul>
+    </div>
+</div>
+<script src="{{ url_for('fridge_scanner.static', filename='fridge_scanner.js') }}" defer></script>
+{% endblock %}
