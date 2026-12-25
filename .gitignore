@@ -32,3 +32,4 @@ Thumbs.db
 Structure.txt
 # Local virtual environment
 .venv/
+.pytest_cache/
